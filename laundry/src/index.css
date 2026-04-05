@@ -1,0 +1,45 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", ui-sans-serif, sans-serif;
+  --font-headline: "Fraunces", serif;
+
+  --color-primary: #00666f;
+  --color-primary-container: #27808a;
+  --color-secondary: #236863;
+  --color-background: #f9f6ef;
+  --color-surface: #fefbf6;
+  --color-on-surface: #181a2e;
+  --color-on-surface-variant: #414754;
+  --color-surface-container-low: #f3efe6;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-high: #ece6db;
+  --color-surface-container-highest: #e4ddd1;
+  --color-outline-variant: #c1c6d7;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+  --color-primary-fixed: #9ff0fb;
+  --color-on-primary-fixed-variant: #004f56;
+  --color-secondary-fixed: #acefe7;
+  --color-on-secondary-fixed-variant: #00504b;
+  --color-tertiary-fixed: #dbe4e7;
+  --color-on-tertiary-fixed-variant: #3f484b;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface font-sans antialiased;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-white/70 backdrop-blur-xl;
+  }
+
+  .primary-gradient {
+    @apply bg-linear-to-br from-primary to-primary-container;
+  }
+}

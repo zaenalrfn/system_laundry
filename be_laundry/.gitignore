@@ -1,0 +1,37 @@
+# Environment
+.env
+.env.*
+
+# Dependencies
+/vendor/
+
+# Storage and runtime
+/storage/cache/
+/storage/logs/
+/storage/tmp/
+
+# Uploaded files (keep structure, ignore contents)
+/storage/uploads/
+
+# Build artifacts
+/public/dist/
+
+# IDE/editor
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Local configs
+*.local
+*.local.*

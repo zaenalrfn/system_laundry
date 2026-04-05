@@ -1,0 +1,43 @@
+[
+{"type":"header","version":"5.2.1","comment":"Export to JSON plugin for PHPMyAdmin"},
+{"type":"database","name":"be_laundry"},
+{"type":"table","name":"detail_transaksi","database":"be_laundry","data":
+[
+
+]
+}
+,{"type":"table","name":"layanan","database":"be_laundry","data":
+[
+{"id":"1","nama_layanan":"Cuci Satuan Reguler","jenis":"satuan","kategori":"reguler","harga":"7000"},
+{"id":"2","nama_layanan":"Cuci Satuan Express","jenis":"satuan","kategori":"express","harga":"12000"},
+{"id":"3","nama_layanan":"Cuci Kiloan Reguler","jenis":"kiloan","kategori":"reguler","harga":"5000"},
+{"id":"4","nama_layanan":"Cuci Kiloan Express","jenis":"kiloan","kategori":"express","harga":"8000"}
+]
+}
+,{"type":"table","name":"pembayaran","database":"be_laundry","data":
+[
+
+]
+}
+,{"type":"table","name":"roles","database":"be_laundry","data":
+[
+{"id":"1","nama_role":"owner"},
+{"id":"2","nama_role":"admin"},
+{"id":"3","nama_role":"karyawan"},
+{"id":"4","nama_role":"pelanggan"}
+]
+}
+,{"type":"table","name":"transaksi","database":"be_laundry","data":
+[
+
+]
+}
+,{"type":"table","name":"users","database":"be_laundry","data":
+[
+{"id":"1","nama":"Owner Laundry","username":"owner","password":"e10adc3949ba59abbe56e057f20f883e","email":"owner@mail.com","role_id":"1"},
+{"id":"2","nama":"Admin Laundry","username":"admin","password":"e10adc3949ba59abbe56e057f20f883e","email":"admin@mail.com","role_id":"2"},
+{"id":"3","nama":"Karyawan 1","username":"karyawan","password":"e10adc3949ba59abbe56e057f20f883e","email":"karyawan@mail.com","role_id":"3"},
+{"id":"4","nama":"Pelanggan 1","username":"user","password":"e10adc3949ba59abbe56e057f20f883e","email":"user@mail.com","role_id":"4"}
+]
+}
+]

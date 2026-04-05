@@ -1,0 +1,11 @@
+{
+  "business_name": "Laundry Flow",
+  "phone": "0812-3456-7890",
+  "address": "Jl. Melati No. 27, Bandung",
+  "email": "support@laundryflow.id",
+  "website": "laundryflow.id",
+  "open_time": "08:00",
+  "close_time": "21:00",
+  "tax_rate": 10,
+  "receipt_note": "Terima kasih sudah mempercayakan cucian Anda."
+}

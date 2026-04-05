@@ -1,0 +1,41 @@
+# Env files
+.env
+.env.*
+
+# Node
+/laundry/node_modules/
+/laundry/dist/
+/laundry/.env.local
+/laundry/.env.*
+
+# PHP dependencies
+/be_laundry/vendor/
+
+# Backend storage/runtime
+/be_laundry/storage/cache/
+/be_laundry/storage/logs/
+/be_laundry/storage/tmp/
+/be_laundry/storage/uploads/
+
+# Build artifacts
+/be_laundry/public/dist/
+
+# IDE/editor
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+
+# Local configs
+*.local
+*.local.*
